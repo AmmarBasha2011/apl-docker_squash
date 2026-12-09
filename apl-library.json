@@ -1,20 +1,20 @@
 {
-  "name": "docker_squash",
-  "package": "docker-squash",
-  "version": "1.0.0",
-  "title": "مكتبة docker_squash — مكتبة docker_squash للغة APL للغة APL",
-  "description": "مكتبة docker_squash للغة APL. كلمات عربية للغة APL تلف حزمة docker_squash.",
-  "entry": "docker_squash_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "docker-squash"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "docker_squash"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-docker_squash"
+ "name": "docker_squash",
+ "package": "docker-squash",
+ "version": "1.0.0",
+ "title": "مكتبة docker_squash للغة APL",
+ "description": "مكتبة docker_squash للغة APL. كلمات عربية للغة APL تلف حزمة docker_squash.",
+ "entry": "docker_squash_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "docker-squash"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "docker_squash"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-docker_squash"
 }
